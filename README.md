@@ -19,6 +19,12 @@
 
 - Earn a Computer Science degree and build the engineering foundation needed to become a Software Engineer at NVIDIA.
 
-I believe my goals are realistic and achievable, even if they look difficult. Because as **Marcus Aurelius** said:
 
-> "Do not think that what is hard for you to master is humanly impossible; and if it is humanly possible, consider it to be within your reach."
+## Tech Stack & Tools
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white" alt="Markdown" />
+</p>
