@@ -20,7 +20,7 @@
 - Earn a Computer Science degree and build the engineering foundation needed to become a Software Engineer at NVIDIA.
 
 
-## Tech Stack
+## Tech Stack & Tools
 
 <p align="center">
   <a href="https://www.python.org/" target="_blank">
