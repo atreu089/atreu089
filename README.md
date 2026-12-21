@@ -17,8 +17,6 @@
 
 - Dive deeper into Linux internals, C/C++, and low-level system architecture to understand how software interacts directly with hardware.
 
-- Earn a Computer Science degree and build the engineering foundation needed to become a Software Engineer at NVIDIA.
-
 
 ## Tech Stack & Tools
 
